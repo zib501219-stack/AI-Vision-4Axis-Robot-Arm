@@ -27,3 +27,13 @@ The repository verifies CAD generation, topology, dimensions, URDF structure and
 ## Resume evidence
 
 The project demonstrates system layout, joint structure, transmission selection, actuator sizing, parametric assembly, cable management, safety design, visual-coordinate workflow and motion-planning model preparation.
+
+## 二维工程图 / 2D engineering drawings
+
+- `drawings/总装图_Overall_Assembly.*`：A2 总装图，直接由详细 STEP 工作站生成三视图、明细栏与装配技术要求。
+- `drawings/大臂侧板_Upper_Arm_Side_Plate.*`：A3 零件图。
+- `drawings/底座安装板_Base_Mounting_Plate.*`：A3 零件图。
+- `drawings/模块化夹指_Modular_Gripper_Finger.*`：A3 零件图。
+- `drawings/二维工程图册_2D_Engineering_Drawings.pdf`：四页合订图册。
+
+标注采用中国大陆简体中文与 GB/T 常用机械制图术语，英文为辅助说明；每张图同时提供 DXF、PDF、PNG 和可重生成 Python 源文件。

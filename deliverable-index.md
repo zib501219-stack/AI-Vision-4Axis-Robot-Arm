@@ -13,3 +13,6 @@
 - `docs/verification_matrix.md` - verified vs pending items
 - `validation/` - four CAD review views and snapshot job
 - `AI-Vision-4Axis-Robot-Arm_Engineering_Project_Book.pdf` - portfolio-ready project book
+- `drawings/总装图_Overall_Assembly.dxf|pdf|png` - detailed A2 assembly drawing from STEP geometry
+- `drawings/大臂侧板_Upper_Arm_Side_Plate.*` / `底座安装板_Base_Mounting_Plate.*` / `模块化夹指_Modular_Gripper_Finger.*` - A3 part drawings
+- `drawings/二维工程图册_2D_Engineering_Drawings.pdf` - four-sheet drawing book
