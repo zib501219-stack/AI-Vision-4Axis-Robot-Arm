@@ -1,0 +1,13 @@
+{
+  "input": "outputs/AI-Vision-4Axis-Robot-Arm/models/detailed_robot_workcell.step",
+  "mode": "view",
+  "outputs": [
+    { "path": "outputs/AI-Vision-4Axis-Robot-Arm/validation/workcell_iso.png", "camera": "iso" },
+    { "path": "outputs/AI-Vision-4Axis-Robot-Arm/validation/workcell_opposite.png", "camera": { "direction": [-1, 1, -0.8] } },
+    { "path": "outputs/AI-Vision-4Axis-Robot-Arm/validation/workcell_front.png", "camera": "front" },
+    { "path": "outputs/AI-Vision-4Axis-Robot-Arm/validation/workcell_top.png", "camera": "top" }
+  ],
+  "render": { "viewLabels": true, "padding": 0.08, "sizeProfile": "assembly" },
+  "display": { "mode": "solid" },
+  "appearance": "workbench"
+}

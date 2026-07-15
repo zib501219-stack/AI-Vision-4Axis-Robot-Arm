@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<!-- cadpy:sourcePath=ai_vision_4axis_srdf.py -->
+<!-- cadpy:sourceHash=c3c40c8e77216e44e9a584ddc5cbfa5c352f01e32a0ac0e6da2f203136e400f0 -->
+<robot xmlns:tcad="https://text-to-cad.dev/srdf" name="ai_vision_4axis_sorting_robot">
+  <tcad:urdf path="ai_vision_4axis.urdf" />
+  <virtual_joint name="world_fixed" type="fixed" parent_frame="world" child_link="base_link" />
+  <group name="manipulator">
+    <chain base_link="base_link" tip_link="wrist_link" />
+  </group>
+  <group name="gripper">
+    <link name="gripper_link" />
+    <link name="tool0" />
+  </group>
+  <end_effector name="sorting_gripper" parent_link="wrist_link" group="gripper" parent_group="manipulator" />
+  <group_state name="home" group="manipulator">
+    <joint name="j1_base_rotation" value="0" />
+    <joint name="j2_shoulder" value="0.35" />
+    <joint name="j3_elbow" value="-0.70" />
+    <joint name="j4_wrist_roll" value="0" />
+  </group_state>
+  <group_state name="inspection_ready" group="manipulator">
+    <joint name="j1_base_rotation" value="0" />
+    <joint name="j2_shoulder" value="0.52" />
+    <joint name="j3_elbow" value="-0.35" />
+    <joint name="j4_wrist_roll" value="0" />
+  </group_state>
+  <disable_collisions link1="base_link" link2="rotary_column" reason="Adjacent" />
+  <disable_collisions link1="rotary_column" link2="upper_arm_link" reason="Adjacent" />
+  <disable_collisions link1="upper_arm_link" link2="forearm_link" reason="Adjacent" />
+  <disable_collisions link1="forearm_link" link2="wrist_link" reason="Adjacent" />
+  <disable_collisions link1="wrist_link" link2="gripper_link" reason="Adjacent" />
+  <disable_collisions link1="gripper_link" link2="tool0" reason="Adjacent" />
+</robot>

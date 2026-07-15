@@ -1,0 +1,25 @@
+item,component,qty,material_or_spec,manufacture_or_source
+1,workbench frame,1,40-series aluminium profile,purchased/cut
+2,robot mounting plate,1,Q235B 18 mm,laser cut + face milling
+3,J1 rotary housing,1,6061-T6,CNC turning/milling
+4,shoulder pedestal,1,6061-T6,CNC milling
+5,upper arm side plates,2,6061-T6,CNC milling
+6,upper arm ribs and covers,8,6061-T6,CNC milling
+7,J3 joint housing,1,6061-T6,CNC turning/milling
+8,forearm side plates,2,6061-T6,CNC milling
+9,forearm ribs and covers,7,6061-T6,CNC milling
+10,J4 wrist housing,1,6061-T6,CNC turning/milling
+11,J1 servo envelope,1,400 W,purchased
+12,J2 servo envelope,1,750 W,purchased
+13,J3 servo envelope,1,400 W,purchased
+14,J4 servo envelope,1,100 W,purchased
+15,J1-J3 harmonic reducers,3,80/100/80,purchased
+16,J4 planetary reducer,1,20:1,purchased
+17,J1-J3 cross roller bearings,3,preloaded,purchased
+18,two-finger electric gripper,1,0-80 mm / 60 N,purchased/custom fingers
+19,industrial camera and lens,1,top fixed,purchased
+20,area light,1,LED,purchased
+21,electrical cabinet and HMI,1,220 VAC / 24 VDC,purchased/integrated
+22,safety fence and light curtain,1 set,STO interlock,purchased/integrated
+23,cable chain and internal wiring,1 set,robot-rated,purchased
+24,sorting bins,4,polymer,purchased
