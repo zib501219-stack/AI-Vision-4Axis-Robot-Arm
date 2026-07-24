@@ -1,0 +1,5 @@
+﻿item,part_no,part_name,qty,material,overall_mm,note,step,dxf,pdf
+1,RA-005,j2_hollow_output_shaft,1,40Cr,37.2x37.2x132.2,"30 mm nominal shaft, 12 mm cable bore",step/RA-005_j2_hollow_output_shaft.step,dxf/RA-005_j2_hollow_output_shaft.dxf,pdf/RA-005_j2_hollow_output_shaft.pdf
+2,RA-006,j2_output_flange,1,40Cr,122x122x39.6,8 x M8 clearance on PCD 88,step/RA-006_j2_output_flange.step,dxf/RA-006_j2_output_flange.dxf,pdf/RA-006_j2_output_flange.pdf
+3,RA-007,j2_bearing_housing,1,6061-T6,126x108x48,Bearing envelope bore 62 mm,step/RA-007_j2_bearing_housing.step,dxf/RA-007_j2_bearing_housing.dxf,pdf/RA-007_j2_bearing_housing.pdf
+4,RA-008,tool_change_flange,1,45 steel,68x68x23.8,6 x M5 clearance on PCD 50,step/RA-008_tool_change_flange.step,dxf/RA-008_tool_change_flange.dxf,pdf/RA-008_tool_change_flange.pdf

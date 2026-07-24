@@ -1,20 +1,17 @@
-# Deliverable index
+# 交付物索引
 
-Resume evidence package: `resume_evidence/README.md`, latest `resume_evidence/装配体复核视图_*.png`, and `docs/shaft_bearing_flange_checks.md`.
-
-- `README.md` - GitHub landing page and evidence boundary
-- `models/detailed_robot_workcell.py` - editable parametric CAD source
-- `models/engineering_primitives.py` - reusable component primitives
-- `models/detailed_robot_workcell.step` - detailed CAD interchange assembly
-- `models/detailed_robot_workcell.glb` - browser preview
-- `robot_description/ai_vision_4axis_urdf.py` - URDF source of truth
-- `robot_description/ai_vision_4axis.urdf` - validated robot model
-- `docs/parameters.csv` / `assumptions.md` - parameter and confidence ledger
-- `docs/preliminary_calculations.md` - reach, torque and gripper sizing
-- `docs/BOM.csv` / `manufacturing_plan.md` - sourcing and process plan
-- `docs/verification_matrix.md` - verified vs pending items
-- `validation/` - four CAD review views and snapshot job
-- `AI-Vision-4Axis-Robot-Arm_Engineering_Project_Book.pdf` - portfolio-ready project book
-- `drawings/总装图_Overall_Assembly.dxf|pdf|png` - detailed A2 assembly drawing from STEP geometry
-- `drawings/大臂侧板_Upper_Arm_Side_Plate.*` / `底座安装板_Base_Mounting_Plate.*` / `模块化夹指_Modular_Gripper_Finger.*` - A3 part drawings
-- `drawings/二维工程图册_2D_Engineering_Drawings.pdf` - four-sheet drawing book
+- `README.md`：GitHub项目首页、核心结果和验证边界
+- `models/detailed_robot_workcell.py|step|glb`：参数化整机源码、STEP与浏览模型
+- `native_sources/solidworks/`：4个基础 SolidWorks 2023 原生零件
+- `native_sources/enhanced_key_parts/`：第一批4个增强关键件
+- `native_sources/production_parts_v2/`：第二批 J2中空轴、输出法兰、轴承座和换枪法兰，含STEP、DXF、A3 PDF、截图、BOM与生成源码
+- `native_sources/engineering_package/`：受控零件号、工程图和爆炸参考装配
+- `native_sources/engineering_analysis/`：扭矩、轴、轴承反力、螺栓和夹紧力初步校核
+- `native_sources/motion_validation/`：3,111个姿态及工作空间验证
+- `native_sources/collision_validation/`：实体交叠、优先级分类和整改工作表
+- `native_sources/structural_analysis/`：上臂简化梁有限元
+- `robot_description/`：URDF、SRDF和规划配置
+- `drawings/`：整机总装图及第一批关键零件图
+- `docs/`：参数、假设、BOM、制造和验证资料
+- `resume_evidence/README.md`及`装配体复核视图_*.png`：简历证据入口
+- `AI-Vision-4Axis-Robot-Arm_Engineering_Project_Book.pdf`：工程项目书

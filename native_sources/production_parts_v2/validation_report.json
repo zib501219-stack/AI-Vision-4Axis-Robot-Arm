@@ -1,0 +1,66 @@
+[
+  {
+    "part_no": "RA-005",
+    "step": "native_sources\\production_parts_v2\\step\\RA-005_j2_hollow_output_shaft.step",
+    "solids": 1,
+    "bbox_mm": [
+      37.2,
+      37.2,
+      132.16
+    ],
+    "expected_bbox_mm": [
+      37.2,
+      37.2,
+      132.16000000000003
+    ],
+    "passed": true
+  },
+  {
+    "part_no": "RA-006",
+    "step": "native_sources\\production_parts_v2\\step\\RA-006_j2_output_flange.step",
+    "solids": 1,
+    "bbox_mm": [
+      122.0,
+      122.0,
+      39.6
+    ],
+    "expected_bbox_mm": [
+      122,
+      122,
+      39.6
+    ],
+    "passed": true
+  },
+  {
+    "part_no": "RA-007",
+    "step": "native_sources\\production_parts_v2\\step\\RA-007_j2_bearing_housing.step",
+    "solids": 1,
+    "bbox_mm": [
+      126.0,
+      108.0,
+      48.0
+    ],
+    "expected_bbox_mm": [
+      126,
+      108,
+      48
+    ],
+    "passed": true
+  },
+  {
+    "part_no": "RA-008",
+    "step": "native_sources\\production_parts_v2\\step\\RA-008_tool_change_flange.step",
+    "solids": 1,
+    "bbox_mm": [
+      68.0,
+      68.0,
+      23.76
+    ],
+    "expected_bbox_mm": [
+      68,
+      68,
+      23.76
+    ],
+    "passed": true
+  }
+]

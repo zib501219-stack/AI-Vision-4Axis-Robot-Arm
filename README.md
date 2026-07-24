@@ -30,6 +30,7 @@
 - [详细参数化模型](models/detailed_robot_workcell.py)及[整机STEP](models/detailed_robot_workcell.step)
 - `native_sources/solidworks/`：4个真实 SolidWorks 2023 `.SLDPRT`
 - `native_sources/enhanced_key_parts/`：增强关键件 STEP、截图和参数化源码
+- `native_sources/production_parts_v2/`：J2中空轴、输出法兰、轴承座、换枪法兰及第二批工程图
 - `drawings/`：总装图及关键零件 DXF、PDF、PNG
 - `native_sources/engineering_package/`：受控零件号、BOM、A3图纸和爆炸参考装配
 - `robot_description/`：URDF、SRDF及规划配置
