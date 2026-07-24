@@ -1,0 +1,5 @@
+﻿item,part_no,part_name,qty,material,overall_size_mm,source_step,drawing_dxf,drawing_pdf
+1,RA-001,base_mounting_plate,1,Q235B,320x320x20,step/base_mounting_plate_enhanced.step,drawings/RA-001_base_mounting_plate.dxf,drawings/RA-001_base_mounting_plate.pdf
+2,RA-002,upper_arm_side_plate,2,6061-T6,230x70x12,step/upper_arm_side_plate_enhanced.step,drawings/RA-002_upper_arm_side_plate.dxf,drawings/RA-002_upper_arm_side_plate.pdf
+3,RA-003,forearm_side_plate,2,6061-T6,190x60x10,step/forearm_side_plate_enhanced.step,drawings/RA-003_forearm_side_plate.dxf,drawings/RA-003_forearm_side_plate.pdf
+4,RA-004,modular_gripper_finger,2,45 steel,70x18x18,step/modular_gripper_finger_enhanced.step,drawings/RA-004_modular_gripper_finger.dxf,drawings/RA-004_modular_gripper_finger.pdf

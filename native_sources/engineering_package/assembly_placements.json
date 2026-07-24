@@ -1,0 +1,30 @@
+[
+  {
+    "part_no": "RA-001",
+    "name": "base_mounting_plate",
+    "x_mm": 0,
+    "y_mm": 0,
+    "z_mm": 0
+  },
+  {
+    "part_no": "RA-002",
+    "name": "upper_arm_side_plate",
+    "x_mm": 400,
+    "y_mm": 0,
+    "z_mm": 0
+  },
+  {
+    "part_no": "RA-003",
+    "name": "forearm_side_plate",
+    "x_mm": 710,
+    "y_mm": 0,
+    "z_mm": 0
+  },
+  {
+    "part_no": "RA-004",
+    "name": "modular_gripper_finger",
+    "x_mm": 980,
+    "y_mm": 0,
+    "z_mm": 0
+  }
+]
