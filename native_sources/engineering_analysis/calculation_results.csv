@@ -1,0 +1,8 @@
+﻿check,result,unit,criterion,status
+minimum_torsion_shaft_diameter,18.24495651301918,mm,>=18.2,PASS
+selected_shaft_torsional_shear,15.54778272867002,MPa,<=40,PASS
+shaft_preliminary_safety_factor,2.5727141096614528,-,>=2.0,PASS
+estimated_bearing_radial_reaction,795.0000000000001,N,<14000 N catalog dynamic rating reference,PASS_PRELIMINARY
+base_bolt_tension_from_moment,95.4,N/bolt,well below M12 proof capacity,PASS_PRELIMINARY
+required_grip_normal_force,49.050000000000004,N,<=60 N design force,PASS
+available_grip_force,60,N,>=required,PASS

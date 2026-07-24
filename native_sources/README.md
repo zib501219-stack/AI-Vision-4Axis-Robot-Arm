@@ -32,3 +32,7 @@ The original `.SLDPRT` files are retained as native sketch/extrusion examples. T
 `engineering_package/` adds controlled part numbers `RA-001` to `RA-004`, BOM, four DXF drawings, four A3 PDF sheets, an exploded reference assembly STEP, placement data, a reviewed assembly snapshot and a validation note.
 
 The reference assembly is an exploded key-part review layout. Use the repository's main detailed robot assembly for system-level arrangement and motion context.
+
+## Engineering analysis
+
+`engineering_analysis/` adds traceable preliminary checks for the 47.7 N.m J2 design torque, 25 mm joint shaft, bearing reaction, base bolts and 60 N gripper. It also includes bearing-seat fits, pivot fits and a verification matrix that separates verified files from unrun FEA and prototype tests.
