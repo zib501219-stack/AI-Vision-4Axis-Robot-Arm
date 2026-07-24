@@ -1,0 +1,113 @@
+{
+  "01_4axis_robot": {
+    "source_step": "C:\\Users\\Administrator\\Documents\\Codex\\2026-07-24\\zha\\work\\repo_sync\\AI-Vision-4Axis-Robot-Arm\\models\\detailed_robot_workcell.step",
+    "solid_count": 277,
+    "bbox_candidate_pair_count": 837,
+    "exact_overlap_pair_count": 753,
+    "exact_intersection_failures": 0,
+    "exact_overlap_threshold_mm3": 0.5,
+    "runtime_seconds": 3.639,
+    "largest_overlap_pairs": [
+      {
+        "solid_a": 25,
+        "solid_b": 26,
+        "common_volume_mm3": 1286369.0943094913
+      },
+      {
+        "solid_a": 28,
+        "solid_b": 78,
+        "common_volume_mm3": 897745.3055918782
+      },
+      {
+        "solid_a": 25,
+        "solid_b": 28,
+        "common_volume_mm3": 830044.991545082
+      },
+      {
+        "solid_a": 26,
+        "solid_b": 28,
+        "common_volume_mm3": 783615.9135725782
+      },
+      {
+        "solid_a": 78,
+        "solid_b": 79,
+        "common_volume_mm3": 754585.5432881977
+      },
+      {
+        "solid_a": 28,
+        "solid_b": 79,
+        "common_volume_mm3": 687497.6224974988
+      },
+      {
+        "solid_a": 131,
+        "solid_b": 132,
+        "common_volume_mm3": 468379.7571839042
+      },
+      {
+        "solid_a": 79,
+        "solid_b": 80,
+        "common_volume_mm3": 443679.52215739805
+      },
+      {
+        "solid_a": 28,
+        "solid_b": 80,
+        "common_volume_mm3": 438172.74871857156
+      },
+      {
+        "solid_a": 1,
+        "solid_b": 19,
+        "common_volume_mm3": 434000.0
+      },
+      {
+        "solid_a": 78,
+        "solid_b": 80,
+        "common_volume_mm3": 417580.72673637467
+      },
+      {
+        "solid_a": 28,
+        "solid_b": 104,
+        "common_volume_mm3": 294465.51360000006
+      },
+      {
+        "solid_a": 132,
+        "solid_b": 133,
+        "common_volume_mm3": 278162.7057253142
+      },
+      {
+        "solid_a": 79,
+        "solid_b": 104,
+        "common_volume_mm3": 272181.69690346275
+      },
+      {
+        "solid_a": 78,
+        "solid_b": 104,
+        "common_volume_mm3": 261546.22720000002
+      },
+      {
+        "solid_a": 131,
+        "solid_b": 133,
+        "common_volume_mm3": 259197.06669858823
+      },
+      {
+        "solid_a": 14,
+        "solid_b": 19,
+        "common_volume_mm3": 243300.0
+      },
+      {
+        "solid_a": 184,
+        "solid_b": 185,
+        "common_volume_mm3": 239483.60798314994
+      },
+      {
+        "solid_a": 26,
+        "solid_b": 78,
+        "common_volume_mm3": 234083.19926189273
+      },
+      {
+        "solid_a": 27,
+        "solid_b": 28,
+        "common_volume_mm3": 204624.0
+      }
+    ]
+  }
+}

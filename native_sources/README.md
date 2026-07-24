@@ -40,3 +40,15 @@ The reference assembly is an exploded key-part review layout. Use the repository
 ## Motion validation
 
 `motion_validation/` contains 3,111 sampled J2/J3 poses, a planar workspace map, singularity flags and a coarse base-clearance screen. The sampled model reproduces the 490 mm theoretical reach. It is an offline kinematic check, not controller or solid-body collision validation.
+
+## Solid overlap screening
+
+`collision_validation/` contains the per-solid bounding boxes and exact common-volume results from the detailed system STEP. The scan found many intersecting pairs, so the detailed STEP is **not released as a collision-free manufacturing assembly**. Some pairs may be intended shaft/hole or fastener fits, while others originate from overlapping solids used to build the visual model. Resolve the listed pairs in a named, constrained native assembly before production use.
+
+## Structural analysis
+
+`structural_analysis/` contains a reproducible 20-element Euler-Bernoulli beam FE check for the upper-arm equivalent section under the 47.7 N.m J2 design moment. The global bending check passes the preliminary stress and deflection limits. This is not a substitute for local 3D analysis of holes, joint rings, contacts and fasteners.
+
+## Native-format status
+
+`native_format_status/` records exactly which SolidWorks, STEP and DXF sources were verified, the NX `-10005` license failure, the enhanced-STEP import limitation and the steps needed to complete a named constrained assembly and 3D solver study on a licensed workstation.

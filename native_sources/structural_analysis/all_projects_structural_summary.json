@@ -1,0 +1,10 @@
+[
+  {
+    "project": "01_4axis_robot",
+    "max_abs_deflection_mm": 0.017769679300609104,
+    "max_bending_stress_mpa": 2.433673469438462,
+    "yield_safety_factor": 98.61635219920313,
+    "stress_pass_sf_1_5": true,
+    "deflection_pass": true
+  }
+]
