@@ -1,5 +1,7 @@
 # Deliverable index
 
+Resume evidence package: `resume_evidence/README.md`, latest `resume_evidence/装配体复核视图_*.png`, and `docs/shaft_bearing_flange_checks.md`.
+
 - `README.md` - GitHub landing page and evidence boundary
 - `models/detailed_robot_workcell.py` - editable parametric CAD source
 - `models/engineering_primitives.py` - reusable component primitives

@@ -1,5 +1,7 @@
 # AI Vision 4-Axis Sorting Robot Arm
 
+> 简历项目证据入口：[`resume_evidence/README.md`](resume_evidence/README.md)
+
 面向螺母、轴套、隔套和小型铝合金支架混合分拣的四轴机器人工作站。项目与简历口径一致：额定负载 2 kg、理论最大水平工作半径 490 mm、重复定位精度设计目标 ±0.2 mm。
 
 ## Engineering scope
