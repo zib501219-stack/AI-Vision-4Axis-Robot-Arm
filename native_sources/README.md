@@ -45,6 +45,8 @@ The reference assembly is an exploded key-part review layout. Use the repository
 
 `collision_validation/` contains the per-solid bounding boxes and exact common-volume results from the detailed system STEP. The scan found many intersecting pairs, so the detailed STEP is **not released as a collision-free manufacturing assembly**. Some pairs may be intended shaft/hole or fastener fits, while others originate from overlapping solids used to build the visual model. Resolve the listed pairs in a named, constrained native assembly before production use.
 
+`overlap_classification_worklist.csv` adds P1/P2/P3 priorities, inferred mechanism zones, likely geometry categories, required actions and an open/closed review field. These are screening inferences; final acceptance still requires named components and section-view review.
+
 ## Structural analysis
 
 `structural_analysis/` contains a reproducible 20-element Euler-Bernoulli beam FE check for the upper-arm equivalent section under the 47.7 N.m J2 design moment. The global bending check passes the preliminary stress and deflection limits. This is not a substitute for local 3D analysis of holes, joint rings, contacts and fasteners.
