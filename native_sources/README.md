@@ -35,4 +35,8 @@ The reference assembly is an exploded key-part review layout. Use the repository
 
 ## Engineering analysis
 
-`engineering_analysis/` adds traceable preliminary checks for the 47.7 N.m J2 design torque, 25 mm joint shaft, bearing reaction, base bolts and 60 N gripper. It also includes bearing-seat fits, pivot fits and a verification matrix that separates verified files from unrun FEA and prototype tests.
+`engineering_analysis/` adds traceable preliminary checks for the 47.7 N.m J2 design torque, 30 mm J2 joint shaft, bearing reaction, base bolts and 60 N gripper. It also includes bearing-seat fits, pivot fits and a verification matrix that separates verified files from unrun FEA and prototype tests.
+
+## Motion validation
+
+`motion_validation/` contains 3,111 sampled J2/J3 poses, a planar workspace map, singularity flags and a coarse base-clearance screen. The sampled model reproduces the 490 mm theoretical reach. It is an offline kinematic check, not controller or solid-body collision validation.

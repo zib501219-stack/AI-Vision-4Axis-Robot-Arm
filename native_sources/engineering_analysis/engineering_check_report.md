@@ -2,9 +2,9 @@
 
 ## Conclusion
 
-The 25 mm preliminary joint shaft passes the simplified torsion check for the 47.7 N.m J2 design torque. Calculated torsional shear is 15.5 MPa against a conservative 40 MPa allowable value, giving a preliminary safety factor of 2.57. The theoretical minimum diameter is 18.2 mm; 25 mm is retained to provide room for keyways, shoulders and stiffness.
+The 30 mm preliminary J2 joint shaft passes the simplified torsion check for the 47.7 N.m J2 design torque. Calculated torsional shear is 9.0 MPa against a conservative 40 MPa allowable value, giving a preliminary safety factor of 4.45. The theoretical minimum diameter is 18.2 mm; 30 mm is retained to match the repository's earlier shaft baseline and provide room for keyways, shoulders and stiffness.
 
-The estimated radial reaction across a 60 mm bearing span is 795 N. A paired 6005-size bearing arrangement is a reasonable envelope for portfolio design, but final life must use the selected manufacturer's dynamic rating, speed spectrum and equivalent-load calculation.
+The estimated radial reaction across a 60 mm bearing span is 795 N. A paired 6006-size bearing arrangement is a reasonable envelope for portfolio design, but final life must use the selected manufacturer's dynamic rating, speed spectrum and equivalent-load calculation.
 
 The 60 N gripper baseline exceeds the 49.1 N normal-force estimate for a 0.5 kg object at friction coefficient 0.3 and safety factor 3.
 
