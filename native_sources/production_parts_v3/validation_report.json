@@ -1,0 +1,66 @@
+[
+  {
+    "part_no": "RA-009",
+    "step": "native_sources\\production_parts_v3\\step\\RA-009_j2_motor_adapter_plate.step",
+    "solids": 1,
+    "bbox_mm": [
+      118.0,
+      102.0,
+      20.0
+    ],
+    "expected_bbox_mm": [
+      118,
+      102,
+      20
+    ],
+    "passed": true
+  },
+  {
+    "part_no": "RA-010",
+    "step": "native_sources\\production_parts_v3\\step\\RA-010_forearm_cross_rib.step",
+    "solids": 1,
+    "bbox_mm": [
+      86.0,
+      58.0,
+      10.0
+    ],
+    "expected_bbox_mm": [
+      86,
+      58,
+      10
+    ],
+    "passed": true
+  },
+  {
+    "part_no": "RA-011",
+    "step": "native_sources\\production_parts_v3\\step\\RA-011_j3_bearing_end_cover.step",
+    "solids": 1,
+    "bbox_mm": [
+      104.0,
+      104.0,
+      21.12
+    ],
+    "expected_bbox_mm": [
+      104,
+      104,
+      21.12
+    ],
+    "passed": true
+  },
+  {
+    "part_no": "RA-012",
+    "step": "native_sources\\production_parts_v3\\step\\RA-012_cable_cover_bracket.step",
+    "solids": 1,
+    "bbox_mm": [
+      64.0,
+      42.0,
+      48.0
+    ],
+    "expected_bbox_mm": [
+      64,
+      42,
+      48
+    ],
+    "passed": true
+  }
+]

@@ -31,6 +31,7 @@
 - `native_sources/solidworks/`：4个真实 SolidWorks 2023 `.SLDPRT`
 - `native_sources/enhanced_key_parts/`：增强关键件 STEP、截图和参数化源码
 - `native_sources/production_parts_v2/`：J2中空轴、输出法兰、轴承座、换枪法兰及第二批工程图
+- `native_sources/production_parts_v3/`：电机转接板、小臂横向筋板、J3端盖和线缆盖支架
 - `drawings/`：总装图及关键零件 DXF、PDF、PNG
 - `native_sources/engineering_package/`：受控零件号、BOM、A3图纸和爆炸参考装配
 - `robot_description/`：URDF、SRDF及规划配置
@@ -43,3 +44,5 @@
 仓库能够证明总体方案、参数化建模、关键零件设计、工程图、运动范围和方案阶段计算。当前系统级 STEP 仍含需要分类处理的实体交叠；结构结果是整体梁有限元初筛，不等同于三维实体 FEA。原生受约束装配、重复定位精度、视觉准确率和实机节拍需在相应软件与样机条件下继续验证。
 
 简历证据入口见 [`resume_evidence/README.md`](resume_evidence/README.md)，原生格式状态见 [`native_sources/native_format_status/`](native_sources/native_format_status/)。
+
+采购询价接口和下单前复核项见 [`docs/procurement_interface_freeze.csv`](docs/procurement_interface_freeze.csv)。

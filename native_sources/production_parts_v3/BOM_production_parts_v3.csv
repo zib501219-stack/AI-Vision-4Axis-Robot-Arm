@@ -1,0 +1,5 @@
+﻿item,part_no,part_name,qty,material,overall_mm,note,step,dxf,pdf
+1,RA-009,j2_motor_adapter_plate,1,6061-T6,118x102x20,J2 servo-to-reducer adapter plate,step/RA-009_j2_motor_adapter_plate.step,dxf/RA-009_j2_motor_adapter_plate.dxf,pdf/RA-009_j2_motor_adapter_plate.pdf
+2,RA-010,forearm_cross_rib,4,6061-T6,86x58x10,Forearm transverse rib with cable relief,step/RA-010_forearm_cross_rib.step,dxf/RA-010_forearm_cross_rib.dxf,pdf/RA-010_forearm_cross_rib.pdf
+3,RA-011,j3_bearing_end_cover,1,6061-T6,104x104x21.1,"J3 bearing end cover, 8 x M8 clearance",step/RA-011_j3_bearing_end_cover.step,dxf/RA-011_j3_bearing_end_cover.dxf,pdf/RA-011_j3_bearing_end_cover.pdf
+4,RA-012,cable_cover_bracket,4,5052-H32,64x42x48,Bent cable-cover support bracket,step/RA-012_cable_cover_bracket.step,dxf/RA-012_cable_cover_bracket.dxf,pdf/RA-012_cable_cover_bracket.pdf

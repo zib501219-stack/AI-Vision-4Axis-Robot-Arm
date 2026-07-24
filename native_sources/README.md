@@ -49,6 +49,8 @@ The reference assembly is an exploded key-part review layout. Use the repository
 
 `solid_component_map.csv` now maps all 277 STEP solids back to their parametric-source component names. The order was accepted only after all six bounding-box coordinates matched the exported STEP within 0.001 mm.
 
+`p1_interference_disposition.csv` records an engineering treatment and closure evidence for all 39 P1 pairs. They remain open until native-assembly edits and a rerun provide closure evidence.
+
 ## Structural analysis
 
 `structural_analysis/` contains a reproducible 20-element Euler-Bernoulli beam FE check for the upper-arm equivalent section under the 47.7 N.m J2 design moment. The global bending check passes the preliminary stress and deflection limits. This is not a substitute for local 3D analysis of holes, joint rings, contacts and fasteners.
@@ -60,3 +62,5 @@ The reference assembly is an exploded key-part review layout. Use the repository
 ## Production parts V2
 
 `production_parts_v2/` adds controlled parts RA-005 to RA-008: J2 hollow output shaft, J2 output flange, J2 bearing housing and tool-change flange. Every part has a single-solid STEP, editable millimetre DXF, A3 PDF, reviewed isometric snapshot, BOM entry and reproducible generator.
+
+`production_parts_v3/` adds RA-009 to RA-012: J2 motor adapter plate, forearm cross rib, J3 bearing end cover and cable-cover bracket, with the same validated deliverable set.

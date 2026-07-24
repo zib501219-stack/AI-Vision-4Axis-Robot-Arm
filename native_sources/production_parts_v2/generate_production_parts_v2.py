@@ -33,6 +33,27 @@ PROJECTS = {
     ],
 }
 
+PROJECTS_V3 = {
+    "AI-Vision-4Axis-Robot-Arm": [
+        dict(no="RA-009", name="j2_motor_adapter_plate", kind="housing", material="6061-T6", dims=(118, 102, 20, 52), qty=1, note="J2 servo-to-reducer adapter plate"),
+        dict(no="RA-010", name="forearm_cross_rib", kind="plate", material="6061-T6", dims=(86, 58, 10, 26), qty=4, note="Forearm transverse rib with cable relief"),
+        dict(no="RA-011", name="j3_bearing_end_cover", kind="flange", material="6061-T6", dims=(104, 16, 54, 78, 8), qty=1, note="J3 bearing end cover, 8 x M8 clearance"),
+        dict(no="RA-012", name="cable_cover_bracket", kind="bracket", material="5052-H32", dims=(64, 42, 48, 3, 10), qty=4, note="Bent cable-cover support bracket"),
+    ],
+    "Automatic-Feeding-Inspection-System": [
+        dict(no="FI-009", name="guide_rail_clamp_plate", kind="plate", material="SUS304", dims=(80, 32, 6, 10), qty=8, note="Adjustable guide-rail clamp plate"),
+        dict(no="FI-010", name="cylinder_rod_clevis", kind="bracket", material="45 steel", dims=(52, 34, 46, 8, 12), qty=4, note="Cylinder rod clevis bracket with 12 mm pin"),
+        dict(no="FI-011", name="valve_manifold_mounting_plate", kind="housing", material="Q235B", dims=(260, 120, 8, 40), qty=1, note="Eight-station valve-manifold mounting plate"),
+        dict(no="FI-012", name="backlight_mount_bracket", kind="bracket", material="5052-H32", dims=(140, 60, 90, 4, 18), qty=2, note="Inspection backlight adjustment bracket"),
+    ],
+    "MKH650-Modular-Manipulator": [
+        dict(no="MK-009", name="j2_motor_adapter_flange", kind="flange", material="42CrMo", dims=(230, 30, 95, 185, 12), qty=1, note="J2 servo/reducer adapter flange"),
+        dict(no="MK-010", name="balance_link_pivot_pin", kind="shaft", material="40Cr", dims=(52, 190, 24), qty=2, note="Hardened balancing-link pivot pin"),
+        dict(no="MK-011", name="upper_arm_service_cover", kind="plate", material="Q355B", dims=(420, 150, 8, 52), qty=2, note="Bolted upper-arm maintenance cover"),
+        dict(no="MK-012", name="service_chain_mount_bracket", kind="bracket", material="Q355B", dims=(150, 90, 120, 10, 24), qty=4, note="Heavy cable-chain end bracket"),
+    ],
+}
+
 
 def bolt_points(count, pcd):
     import math
@@ -178,9 +199,9 @@ def validate_step(path, expected):
     return dict(solids=solids, bbox_mm=[round(v,3) for v in actual], expected_bbox_mm=list(expected), passed=passed)
 
 
-def run(repo):
-    specs = PROJECTS[repo.name]
-    out = repo / "native_sources" / "production_parts_v2"
+def run(repo, specs=None, folder_name="production_parts_v2"):
+    specs = specs or PROJECTS[repo.name]
+    out = repo / "native_sources" / folder_name
     for name in ("step","dxf","pdf"):
         (out/name).mkdir(parents=True, exist_ok=True)
     validations=[]
@@ -193,14 +214,14 @@ def run(repo):
         make_dxf(spec,dxf)
         make_pdf(spec,pdf)
         validations.append({"part_no":spec["no"],"step":str(step.relative_to(repo)),**validate_step(step,overall(spec))})
-    with (out/"BOM_production_parts_v2.csv").open("w",newline="",encoding="utf-8-sig") as f:
+    with (out/f"BOM_{folder_name}.csv").open("w",newline="",encoding="utf-8-sig") as f:
         fields=["item","part_no","part_name","qty","material","overall_mm","note","step","dxf","pdf"]
         writer=csv.DictWriter(f,fieldnames=fields); writer.writeheader()
         for i,spec in enumerate(specs,1):
             writer.writerow(dict(item=i,part_no=spec["no"],part_name=spec["name"],qty=spec["qty"],material=spec["material"],overall_mm="x".join(str(round(v,1)) for v in overall(spec)),note=spec["note"],step=f'step/{spec["no"]}_{spec["name"]}.step',dxf=f'dxf/{spec["no"]}_{spec["name"]}.dxf',pdf=f'pdf/{spec["no"]}_{spec["name"]}.pdf'))
     (out/"validation_report.json").write_text(json.dumps(validations,indent=2),encoding="utf-8")
     (out/"README.md").write_text(
-        "# Production Parts V2\n\nSecond controlled batch of four parametric key parts. Each part includes validated single-solid STEP, editable millimetre DXF, A3 PDF and BOM entry. Purchased-component interfaces remain subject to final supplier drawings.\n",
+        f"# {folder_name.replace('_', ' ').title()}\n\nControlled batch of four parametric key parts. Each part includes validated single-solid STEP, editable millimetre DXF, A3 PDF and BOM entry. Purchased-component interfaces remain subject to final supplier drawings.\n",
         encoding="utf-8",
     )
     print(repo.name, validations)
@@ -211,10 +232,12 @@ def main():
     local_repo = script.parents[2]
     if local_repo.name in PROJECTS:
         run(local_repo)
+        run(local_repo, PROJECTS_V3[local_repo.name], "production_parts_v3")
         return
     repo_sync=script.parents[1]/"repo_sync"
     for repo_name in PROJECTS:
         run(repo_sync/repo_name)
+        run(repo_sync/repo_name, PROJECTS_V3[repo_name], "production_parts_v3")
 
 
 if __name__=="__main__":
