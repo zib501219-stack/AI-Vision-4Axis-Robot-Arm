@@ -1,10 +1,10 @@
 {
   "path": "STEP\\assemblies\\RA-100_base_module.STEP",
-  "bytes": 290463,
+  "bytes": 290354,
   "status": "pass",
   "insert_error": 0,
   "component_name": "RA-100_base_module.STEP-1",
   "open_method": "SolidWorks 3D Interconnect assembly insertion",
   "title": "装配体1",
-  "seconds": 6.319
+  "seconds": 5.778
 }

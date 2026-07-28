@@ -1,9 +1,9 @@
 {
   "path": "STEP\\parts\\RA-009_forearm_link.STEP",
-  "bytes": 73322,
+  "bytes": 67830,
   "status": "pass",
   "errors": 0,
   "open_method": "SolidWorks STEP import",
   "title": "RA-009_forearm_link.SLDPRT",
-  "seconds": 4.862
+  "seconds": 4.242
 }

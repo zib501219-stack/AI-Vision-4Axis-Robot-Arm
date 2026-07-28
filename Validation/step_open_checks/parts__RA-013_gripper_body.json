@@ -1,9 +1,9 @@
 {
   "path": "STEP\\parts\\RA-013_gripper_body.STEP",
-  "bytes": 42765,
+  "bytes": 42758,
   "status": "pass",
   "errors": 0,
   "open_method": "SolidWorks STEP import",
   "title": "RA-013_gripper_body.SLDPRT",
-  "seconds": 5.349
+  "seconds": 4.188
 }

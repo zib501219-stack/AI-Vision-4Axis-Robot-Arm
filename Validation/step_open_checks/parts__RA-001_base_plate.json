@@ -1,9 +1,9 @@
 {
   "path": "STEP\\parts\\RA-001_base_plate.STEP",
-  "bytes": 46766,
+  "bytes": 46732,
   "status": "pass",
   "errors": 0,
   "open_method": "SolidWorks STEP import",
   "title": "RA-001_base_plate.SLDPRT",
-  "seconds": 4.858
+  "seconds": 4.245
 }

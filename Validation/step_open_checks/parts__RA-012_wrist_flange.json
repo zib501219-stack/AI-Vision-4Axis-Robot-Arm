@@ -1,9 +1,9 @@
 {
   "path": "STEP\\parts\\RA-012_wrist_flange.STEP",
-  "bytes": 54630,
+  "bytes": 54618,
   "status": "pass",
   "errors": 0,
   "open_method": "SolidWorks STEP import",
   "title": "RA-012_wrist_flange.SLDPRT",
-  "seconds": 5.214
+  "seconds": 4.283
 }

@@ -1,9 +1,9 @@
 {
   "path": "STEP\\parts\\RA-003_top_flange.STEP",
-  "bytes": 65217,
+  "bytes": 65188,
   "status": "pass",
   "errors": 0,
   "open_method": "SolidWorks STEP import",
   "title": "RA-003_top_flange.SLDPRT",
-  "seconds": 4.997
+  "seconds": 4.206
 }

@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "project": "4Axis-Part-Sorting-Robot",
+  "main_assembly": "RA-000_main_assembly.SLDASM",
+  "main_modules": [
+    {
+      "component": "RA-300_gripper_module-1",
+      "fixed": false,
+      "mate_count": 3
+    },
+    {
+      "component": "RA-100_base_module-1",
+      "fixed": true,
+      "mate_count": 0
+    },
+    {
+      "component": "RA-200_arm_module-1",
+      "fixed": false,
+      "mate_count": 3
+    }
+  ],
+  "subassemblies": [
+    {
+      "assembly": "RA-100_base_module.SLDASM",
+      "status": "pass",
+      "component_count": 7,
+      "all_components_fixed": true
+    },
+    {
+      "assembly": "RA-200_arm_module.SLDASM",
+      "status": "pass",
+      "component_count": 8,
+      "all_components_fixed": true
+    },
+    {
+      "assembly": "RA-300_gripper_module.SLDASM",
+      "status": "pass",
+      "component_count": 5,
+      "all_components_fixed": true
+    }
+  ],
+  "joint_or_support_checks": [
+    {
+      "name": "upper_arm_left",
+      "joint_center_total_error_mm": 0.0
+    },
+    {
+      "name": "forearm_left",
+      "joint_center_total_error_mm": 0.0
+    }
+  ],
+  "validation_boundary": "Digital assembly positioning and constraint validation; not physical assembly evidence."
+}
