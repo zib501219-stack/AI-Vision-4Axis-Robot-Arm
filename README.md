@@ -1,48 +1,30 @@
-# 机器视觉四轴分拣机器人
+# 四轴零件分拣机械臂结构设计
 
-面向螺母、轴套、隔套和小型铝合金支架混合分拣的本科机械设计作品。设计指标为额定负载 2 kg、理论最大水平工作半径 490 mm；重复定位精度 ±0.2 mm 是设计目标，不作为实测结果。
+本目录为按简历项目重新建立的可编辑机械设计包。关键自制件采用 SolidWorks 原生草图、拉伸、凸台等特征建模；外购电机、减速机、气缸和振动盘为接口级简化件，并在 BOM 中单独标明。
 
-![工作站总体模型](validation/workcell_iso_20260715T160609Z.png)
+## 简历基线
 
-## 项目内容
+- 额定负载 2 kg
+- 工作半径约 500 mm
+- 底座回转加三段臂结构
+- 气动夹爪
 
-- J1-J3 伺服电机与谐波减速器，J4 伺服电机与行星减速器
-- 6061-T6 双侧板箱式连杆、30 mm J2轴和轴承/法兰接口
-- 60 N 两指电动夹爪及可更换夹指
-- 工业相机、远心镜头、面光源和四类分拣料盘
-- 四轴 URDF、SRDF、关节范围和离线工作空间验证
-- 参数化整机、关键零件、工程图、BOM及设计计算
+## 工程补全说明
 
-## 核心结果
+- 两段主要臂长按 240 mm 与 200 mm 建模，末端安装段补足约 500 mm 工作半径。
+- 气动夹爪和关节电机按外购件简化，接口尺寸为本次设计值。
+- 零件材料和安全系数属于工程补全值，不是实机测量值。
 
-| 项目 | 结果 |
-|---|---:|
-| 理论最大水平工作半径 | 490 mm |
-| J2设计扭矩 | 47.7 N·m |
-| 工作空间采样 | 3,111个姿态 |
-| 上臂简化梁最大应力 | 2.43 MPa |
-| 上臂简化梁最大挠度 | 0.018 mm |
+## 目录
 
-![工作空间与姿态验证](native_sources/motion_validation/workspace_map.png)
+- `SolidWorks/parts`：原生零件源文件，保留特征树。
+- `SolidWorks/assemblies`：功能子装配与总装源文件。
+- `STEP`：零件、子装配和总装交换格式。
+- `Drawings`：关键零件与总装的 SolidWorks 工程图、PDF、DXF。
+- `Screenshots`：零件、子装配和总装等轴测截图。
+- `Documents`：参数、BOM、计算说明和制造说明。
+- `Validation`：生成记录与打开验证记录。
 
-## 可编辑交付物
+## 证据边界
 
-- [详细参数化模型](models/detailed_robot_workcell.py)及[整机STEP](models/detailed_robot_workcell.step)
-- `native_sources/solidworks/`：4个真实 SolidWorks 2023 `.SLDPRT`
-- `native_sources/enhanced_key_parts/`：增强关键件 STEP、截图和参数化源码
-- `native_sources/production_parts_v2/`：J2中空轴、输出法兰、轴承座、换枪法兰及第二批工程图
-- `native_sources/production_parts_v3/`：电机转接板、小臂横向筋板、J3端盖和线缆盖支架
-- `drawings/`：总装图及关键零件 DXF、PDF、PNG
-- `native_sources/engineering_package/`：受控零件号、BOM、A3图纸和爆炸参考装配
-- `robot_description/`：URDF、SRDF及规划配置
-- [工程项目书](AI-Vision-4Axis-Robot-Arm_Engineering_Project_Book.pdf)
-
-![工程图示例](drawings/大臂侧板_Upper_Arm_Side_Plate.png)
-
-## 验证边界
-
-仓库能够证明总体方案、参数化建模、关键零件设计、工程图、运动范围和方案阶段计算。当前系统级 STEP 仍含需要分类处理的实体交叠；结构结果是整体梁有限元初筛，不等同于三维实体 FEA。原生受约束装配、重复定位精度、视觉准确率和实机节拍需在相应软件与样机条件下继续验证。
-
-简历证据入口见 [`resume_evidence/README.md`](resume_evidence/README.md)，原生格式状态见 [`native_sources/native_format_status/`](native_sources/native_format_status/)。
-
-采购询价接口和下单前复核项见 [`docs/procurement_interface_freeze.csv`](docs/procurement_interface_freeze.csv)。
+这是数字化结构设计和可打开性验证，不等同于实机制造、装配、节拍、精度或负载试验。文件中不会把外购简化件、估算计算或软件打开检查写成实机结果。

@@ -1,9 +1,0 @@
-﻿parameter,value,unit,status,note
-rated_payload,2,kg,resume baseline,system rated payload
-J2_design_torque,47.7,N.m,calculated baseline,static moment with dynamic and service factors
-shaft_allowable_shear,40,MPa,assumed,conservative preliminary value
-selected_shaft_diameter,30,mm,selected,preliminary joint shaft
-bearing_span,60.0,mm,assumed,distance used for radial reaction estimate
-base_bolt_pattern_radius,125.0,mm,model baseline,four-bolt pattern
-workpiece_for_grip_check,0.5,kg,assumed,representative gripped object
-grip_friction_coefficient,0.3,-,assumed,dry contact estimate

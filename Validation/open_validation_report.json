@@ -1,0 +1,967 @@
+{
+  "project": "01_4axis_sorting_robot",
+  "total": 107,
+  "passed": 107,
+  "failed": 0,
+  "solidworks_checks": 29,
+  "secondary_checks": 78,
+  "results": [
+    {
+      "path": "Drawings\\RA-000_main_assembly.SLDDRW",
+      "relative": "Drawings\\RA-000_main_assembly.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 284640,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-001_base_plate.SLDDRW",
+      "relative": "Drawings\\RA-001_base_plate.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 90676,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-002_base_column.SLDDRW",
+      "relative": "Drawings\\RA-002_base_column.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 96812,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-003_top_flange.SLDDRW",
+      "relative": "Drawings\\RA-003_top_flange.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 111598,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-005_shoulder_plate.SLDDRW",
+      "relative": "Drawings\\RA-005_shoulder_plate.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 94997,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-006_j2_shaft.SLDDRW",
+      "relative": "Drawings\\RA-006_j2_shaft.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 92020,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-007_upper_arm_link.SLDDRW",
+      "relative": "Drawings\\RA-007_upper_arm_link.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 99805,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-009_forearm_link.SLDDRW",
+      "relative": "Drawings\\RA-009_forearm_link.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 98845,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-013_gripper_body.SLDDRW",
+      "relative": "Drawings\\RA-013_gripper_body.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 95203,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-014_gripper_finger.SLDDRW",
+      "relative": "Drawings\\RA-014_gripper_finger.SLDDRW",
+      "kind": "native",
+      "doc_type": 3,
+      "bytes": 90525,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\assemblies\\RA-000_main_assembly.SLDASM",
+      "relative": "SolidWorks\\assemblies\\RA-000_main_assembly.SLDASM",
+      "kind": "native",
+      "doc_type": 2,
+      "bytes": 203899,
+      "errors": 0,
+      "warnings": 32,
+      "opened": true,
+      "component_count": 23,
+      "missing_references": [],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\assemblies\\RA-100_base_module.SLDASM",
+      "relative": "SolidWorks\\assemblies\\RA-100_base_module.SLDASM",
+      "kind": "native",
+      "doc_type": 2,
+      "bytes": 137201,
+      "errors": 0,
+      "warnings": 32,
+      "opened": true,
+      "component_count": 7,
+      "missing_references": [],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\assemblies\\RA-200_arm_module.SLDASM",
+      "relative": "SolidWorks\\assemblies\\RA-200_arm_module.SLDASM",
+      "kind": "native",
+      "doc_type": 2,
+      "bytes": 114601,
+      "errors": 0,
+      "warnings": 32,
+      "opened": true,
+      "component_count": 8,
+      "missing_references": [],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\assemblies\\RA-300_gripper_module.SLDASM",
+      "relative": "SolidWorks\\assemblies\\RA-300_gripper_module.SLDASM",
+      "kind": "native",
+      "doc_type": 2,
+      "bytes": 114874,
+      "errors": 0,
+      "warnings": 32,
+      "opened": true,
+      "component_count": 5,
+      "missing_references": [],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-001_base_plate.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-001_base_plate.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 93447,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 22,
+      "named_design_features": [
+        "01_Base_Profile",
+        "01_Base_Extrude",
+        "02_Boss_Profile",
+        "02_Reinforcement_Boss"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-002_base_column.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-002_base_column.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 88927,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 24,
+      "named_design_features": [
+        "01_Shaft_Profile_D150",
+        "01_Shaft_Step_D150",
+        "02_Shaft_Profile_D185",
+        "02_Shaft_Step_D185",
+        "03_Shaft_Profile_D105",
+        "03_Shaft_Step_D105"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-003_top_flange.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-003_top_flange.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 112835,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 22,
+      "named_design_features": [
+        "01_Flange_Profile",
+        "01_Flange_Extrude",
+        "02_Hub_Profile",
+        "02_Locating_Hub"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-004_j1_motor_reducer.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-004_j1_motor_reducer.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 92253,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 24,
+      "named_design_features": [
+        "01_Housing_Profile",
+        "01_Housing_Block",
+        "02_Face_Boss_Profile",
+        "02_Face_Locating_Boss",
+        "03_Output_Shaft_Profile",
+        "03_Output_Shaft"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-005_shoulder_plate.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-005_shoulder_plate.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 101779,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 22,
+      "named_design_features": [
+        "01_Base_Profile",
+        "01_Base_Extrude",
+        "02_Boss_Profile",
+        "02_Reinforcement_Boss"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-006_j2_shaft.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-006_j2_shaft.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 77364,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 24,
+      "named_design_features": [
+        "01_Shaft_Profile_D68",
+        "01_Shaft_Step_D68",
+        "02_Shaft_Profile_D52",
+        "02_Shaft_Step_D52",
+        "03_Shaft_Profile_D38",
+        "03_Shaft_Step_D38"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-007_upper_arm_link.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-007_upper_arm_link.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 122759,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 24,
+      "named_design_features": [
+        "01_Link_Profile",
+        "01_Link_Plate",
+        "02_End_Boss_Profiles",
+        "02_Bearing_Seat_Bosses",
+        "03_Center_Rib_Profile",
+        "03_Center_Rib"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-008_j3_shaft.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-008_j3_shaft.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 76654,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 24,
+      "named_design_features": [
+        "01_Shaft_Profile_D58",
+        "01_Shaft_Step_D58",
+        "02_Shaft_Profile_D46",
+        "02_Shaft_Step_D46",
+        "03_Shaft_Profile_D34",
+        "03_Shaft_Step_D34"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-009_forearm_link.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-009_forearm_link.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 122791,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 24,
+      "named_design_features": [
+        "01_Link_Profile",
+        "01_Link_Plate",
+        "02_End_Boss_Profiles",
+        "02_Bearing_Seat_Bosses",
+        "03_Center_Rib_Profile",
+        "03_Center_Rib"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-010_wrist_shaft.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-010_wrist_shaft.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 76185,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 24,
+      "named_design_features": [
+        "01_Shaft_Profile_D48",
+        "01_Shaft_Step_D48",
+        "02_Shaft_Profile_D36",
+        "02_Shaft_Step_D36",
+        "03_Shaft_Profile_D26",
+        "03_Shaft_Step_D26"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-011_j2_j3_motor.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-011_j2_j3_motor.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 92293,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 24,
+      "named_design_features": [
+        "01_Housing_Profile",
+        "01_Housing_Block",
+        "02_Face_Boss_Profile",
+        "02_Face_Locating_Boss",
+        "03_Output_Shaft_Profile",
+        "03_Output_Shaft"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-012_wrist_flange.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-012_wrist_flange.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 109364,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 22,
+      "named_design_features": [
+        "01_Flange_Profile",
+        "01_Flange_Extrude",
+        "02_Hub_Profile",
+        "02_Locating_Hub"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-013_gripper_body.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-013_gripper_body.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 91727,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 22,
+      "named_design_features": [
+        "01_Housing_Profile",
+        "01_Housing_Block",
+        "02_Face_Boss_Profile",
+        "02_Face_Locating_Boss"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-014_gripper_finger.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-014_gripper_finger.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 90984,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 22,
+      "named_design_features": [
+        "01_Base_Profile",
+        "01_Base_Extrude",
+        "02_Boss_Profile",
+        "02_Reinforcement_Boss"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "SolidWorks\\parts\\RA-015_pneumatic_actuator.SLDPRT",
+      "relative": "SolidWorks\\parts\\RA-015_pneumatic_actuator.SLDPRT",
+      "kind": "native",
+      "doc_type": 1,
+      "bytes": 82227,
+      "errors": 0,
+      "warnings": 0,
+      "opened": true,
+      "feature_count": 22,
+      "named_design_features": [
+        "01_Housing_Profile",
+        "01_Housing_Block",
+        "03_Output_Shaft_Profile",
+        "03_Output_Shaft"
+      ],
+      "status": "pass"
+    },
+    {
+      "path": "Documents\\assumptions.md",
+      "relative": "Documents\\assumptions.md",
+      "bytes": 282,
+      "status": "pass"
+    },
+    {
+      "path": "Documents\\BOM.csv",
+      "relative": "Documents\\BOM.csv",
+      "bytes": 1674,
+      "rows": 16,
+      "status": "pass"
+    },
+    {
+      "path": "Documents\\calculations.md",
+      "relative": "Documents\\calculations.md",
+      "bytes": 712,
+      "status": "pass"
+    },
+    {
+      "path": "Documents\\manufacturing_notes.md",
+      "relative": "Documents\\manufacturing_notes.md",
+      "bytes": 675,
+      "status": "pass"
+    },
+    {
+      "path": "Documents\\parameters.csv",
+      "relative": "Documents\\parameters.csv",
+      "bytes": 3272,
+      "rows": 16,
+      "status": "pass"
+    },
+    {
+      "path": "Documents\\四轴零件分拣机械臂结构设计_设计说明书.pdf",
+      "relative": "Documents\\四轴零件分拣机械臂结构设计_设计说明书.pdf",
+      "bytes": 638367,
+      "pages": 8,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-000_main_assembly.DXF",
+      "relative": "Drawings\\RA-000_main_assembly.DXF",
+      "bytes": 180958,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-000_main_assembly.PDF",
+      "relative": "Drawings\\RA-000_main_assembly.PDF",
+      "bytes": 123608,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-001_base_plate.DXF",
+      "relative": "Drawings\\RA-001_base_plate.DXF",
+      "bytes": 59656,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-001_base_plate.PDF",
+      "relative": "Drawings\\RA-001_base_plate.PDF",
+      "bytes": 114517,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-002_base_column.DXF",
+      "relative": "Drawings\\RA-002_base_column.DXF",
+      "bytes": 55017,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-002_base_column.PDF",
+      "relative": "Drawings\\RA-002_base_column.PDF",
+      "bytes": 115673,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-003_top_flange.DXF",
+      "relative": "Drawings\\RA-003_top_flange.DXF",
+      "bytes": 69414,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-003_top_flange.PDF",
+      "relative": "Drawings\\RA-003_top_flange.PDF",
+      "bytes": 117280,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-005_shoulder_plate.DXF",
+      "relative": "Drawings\\RA-005_shoulder_plate.DXF",
+      "bytes": 60549,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-005_shoulder_plate.PDF",
+      "relative": "Drawings\\RA-005_shoulder_plate.PDF",
+      "bytes": 114766,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-006_j2_shaft.DXF",
+      "relative": "Drawings\\RA-006_j2_shaft.DXF",
+      "bytes": 55007,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-006_j2_shaft.PDF",
+      "relative": "Drawings\\RA-006_j2_shaft.PDF",
+      "bytes": 115298,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-007_upper_arm_link.DXF",
+      "relative": "Drawings\\RA-007_upper_arm_link.DXF",
+      "bytes": 61162,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-007_upper_arm_link.PDF",
+      "relative": "Drawings\\RA-007_upper_arm_link.PDF",
+      "bytes": 115383,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-009_forearm_link.DXF",
+      "relative": "Drawings\\RA-009_forearm_link.DXF",
+      "bytes": 61113,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-009_forearm_link.PDF",
+      "relative": "Drawings\\RA-009_forearm_link.PDF",
+      "bytes": 115221,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-013_gripper_body.DXF",
+      "relative": "Drawings\\RA-013_gripper_body.DXF",
+      "bytes": 60109,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-013_gripper_body.PDF",
+      "relative": "Drawings\\RA-013_gripper_body.PDF",
+      "bytes": 114828,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-014_gripper_finger.DXF",
+      "relative": "Drawings\\RA-014_gripper_finger.DXF",
+      "bytes": 56724,
+      "status": "pass"
+    },
+    {
+      "path": "Drawings\\RA-014_gripper_finger.PDF",
+      "relative": "Drawings\\RA-014_gripper_finger.PDF",
+      "bytes": 113128,
+      "pages": 1,
+      "status": "pass"
+    },
+    {
+      "path": "README.md",
+      "relative": "README.md",
+      "bytes": 1400,
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-000_main_assembly.png",
+      "relative": "Screenshots\\RA-000_main_assembly.png",
+      "bytes": 121756,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-001_base_plate.png",
+      "relative": "Screenshots\\RA-001_base_plate.png",
+      "bytes": 104631,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-002_base_column.png",
+      "relative": "Screenshots\\RA-002_base_column.png",
+      "bytes": 98703,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-003_top_flange.png",
+      "relative": "Screenshots\\RA-003_top_flange.png",
+      "bytes": 112406,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-004_j1_motor_reducer.png",
+      "relative": "Screenshots\\RA-004_j1_motor_reducer.png",
+      "bytes": 95482,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-005_shoulder_plate.png",
+      "relative": "Screenshots\\RA-005_shoulder_plate.png",
+      "bytes": 108154,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-006_j2_shaft.png",
+      "relative": "Screenshots\\RA-006_j2_shaft.png",
+      "bytes": 89859,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-007_upper_arm_link.png",
+      "relative": "Screenshots\\RA-007_upper_arm_link.png",
+      "bytes": 126196,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-008_j3_shaft.png",
+      "relative": "Screenshots\\RA-008_j3_shaft.png",
+      "bytes": 88968,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-009_forearm_link.png",
+      "relative": "Screenshots\\RA-009_forearm_link.png",
+      "bytes": 126865,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-010_wrist_shaft.png",
+      "relative": "Screenshots\\RA-010_wrist_shaft.png",
+      "bytes": 89339,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-011_j2_j3_motor.png",
+      "relative": "Screenshots\\RA-011_j2_j3_motor.png",
+      "bytes": 94593,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-012_wrist_flange.png",
+      "relative": "Screenshots\\RA-012_wrist_flange.png",
+      "bytes": 109192,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-013_gripper_body.png",
+      "relative": "Screenshots\\RA-013_gripper_body.png",
+      "bytes": 97665,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-014_gripper_finger.png",
+      "relative": "Screenshots\\RA-014_gripper_finger.png",
+      "bytes": 105782,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-015_pneumatic_actuator.png",
+      "relative": "Screenshots\\RA-015_pneumatic_actuator.png",
+      "bytes": 95168,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-100_base_module.png",
+      "relative": "Screenshots\\RA-100_base_module.png",
+      "bytes": 129015,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-200_arm_module.png",
+      "relative": "Screenshots\\RA-200_arm_module.png",
+      "bytes": 108129,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Screenshots\\RA-300_gripper_module.png",
+      "relative": "Screenshots\\RA-300_gripper_module.png",
+      "bytes": 119967,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Sources\\project_manifest.json",
+      "relative": "Sources\\project_manifest.json",
+      "bytes": 22772,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\book_render\\page-1.png",
+      "relative": "Validation\\book_render\\page-1.png",
+      "bytes": 115892,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\book_render\\page-2.png",
+      "relative": "Validation\\book_render\\page-2.png",
+      "bytes": 91744,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\book_render\\page-3.png",
+      "relative": "Validation\\book_render\\page-3.png",
+      "bytes": 111741,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\book_render\\page-4.png",
+      "relative": "Validation\\book_render\\page-4.png",
+      "bytes": 159512,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\book_render\\page-5.png",
+      "relative": "Validation\\book_render\\page-5.png",
+      "bytes": 100137,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\book_render\\page-6.png",
+      "relative": "Validation\\book_render\\page-6.png",
+      "bytes": 78835,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\book_render\\page-7.png",
+      "relative": "Validation\\book_render\\page-7.png",
+      "bytes": 102094,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\book_render\\page-8.png",
+      "relative": "Validation\\book_render\\page-8.png",
+      "bytes": 100129,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\cad_inspect.json",
+      "relative": "Validation\\cad_inspect.json",
+      "bytes": 3767,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\generation_report.json",
+      "relative": "Validation\\generation_report.json",
+      "bytes": 22798,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\open_validation_report.json",
+      "relative": "Validation\\open_validation_report.json",
+      "bytes": 49834,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\RA_cad_snapshot_20260728T152654Z.png",
+      "relative": "Validation\\RA_cad_snapshot_20260728T152654Z.png",
+      "bytes": 400688,
+      "image_format": "PNG",
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\assemblies__RA-000_main_assembly.json",
+      "relative": "Validation\\step_open_checks\\assemblies__RA-000_main_assembly.json",
+      "bytes": 402,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\assemblies__RA-100_base_module.json",
+      "relative": "Validation\\step_open_checks\\assemblies__RA-100_base_module.json",
+      "bytes": 398,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\assemblies__RA-200_arm_module.json",
+      "relative": "Validation\\step_open_checks\\assemblies__RA-200_arm_module.json",
+      "bytes": 396,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\assemblies__RA-300_gripper_module.json",
+      "relative": "Validation\\step_open_checks\\assemblies__RA-300_gripper_module.json",
+      "bytes": 404,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-001_base_plate.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-001_base_plate.json",
+      "bytes": 326,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-002_base_column.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-002_base_column.json",
+      "bytes": 328,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-003_top_flange.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-003_top_flange.json",
+      "bytes": 326,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-004_j1_motor_reducer.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-004_j1_motor_reducer.json",
+      "bytes": 338,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-005_shoulder_plate.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-005_shoulder_plate.json",
+      "bytes": 334,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-006_j2_shaft.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-006_j2_shaft.json",
+      "bytes": 322,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-007_upper_arm_link.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-007_upper_arm_link.json",
+      "bytes": 334,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-008_j3_shaft.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-008_j3_shaft.json",
+      "bytes": 322,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-009_forearm_link.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-009_forearm_link.json",
+      "bytes": 330,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-010_wrist_shaft.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-010_wrist_shaft.json",
+      "bytes": 328,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-011_j2_j3_motor.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-011_j2_j3_motor.json",
+      "bytes": 328,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-012_wrist_flange.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-012_wrist_flange.json",
+      "bytes": 330,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-013_gripper_body.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-013_gripper_body.json",
+      "bytes": 330,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-014_gripper_finger.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-014_gripper_finger.json",
+      "bytes": 333,
+      "status": "pass"
+    },
+    {
+      "path": "Validation\\step_open_checks\\parts__RA-015_pneumatic_actuator.json",
+      "relative": "Validation\\step_open_checks\\parts__RA-015_pneumatic_actuator.json",
+      "bytes": 342,
+      "status": "pass"
+    }
+  ]
+}

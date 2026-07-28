@@ -1,0 +1,16 @@
+﻿图号,名称,数量,材料/类型,建模来源,零件文件,STEP文件
+RA-001,底座安装板,1,Q235B,自制件原生建模,RA-001_base_plate.SLDPRT,RA-001_base_plate.STEP
+RA-002,回转立柱,1,Q235B,自制件原生建模,RA-002_base_column.SLDPRT,RA-002_base_column.STEP
+RA-003,立柱上法兰,1,45钢,自制件原生建模,RA-003_top_flange.SLDPRT,RA-003_top_flange.STEP
+RA-004,J1电机减速机简化件,1,外购件,外购简化,RA-004_j1_motor_reducer.SLDPRT,RA-004_j1_motor_reducer.STEP
+RA-005,肩部支撑侧板,2,Q235B,自制件原生建模,RA-005_shoulder_plate.SLDPRT,RA-005_shoulder_plate.STEP
+RA-006,J2阶梯轴,1,40Cr,自制件原生建模,RA-006_j2_shaft.SLDPRT,RA-006_j2_shaft.STEP
+RA-007,上臂侧板,2,6061-T6,自制件原生建模,RA-007_upper_arm_link.SLDPRT,RA-007_upper_arm_link.STEP
+RA-008,J3阶梯轴,1,40Cr,自制件原生建模,RA-008_j3_shaft.SLDPRT,RA-008_j3_shaft.STEP
+RA-009,前臂侧板,2,6061-T6,自制件原生建模,RA-009_forearm_link.SLDPRT,RA-009_forearm_link.STEP
+RA-010,腕部轴,1,40Cr,自制件原生建模,RA-010_wrist_shaft.SLDPRT,RA-010_wrist_shaft.STEP
+RA-011,关节电机减速机简化件,2,外购件,外购简化,RA-011_j2_j3_motor.SLDPRT,RA-011_j2_j3_motor.STEP
+RA-012,腕部连接法兰,1,45钢,自制件原生建模,RA-012_wrist_flange.SLDPRT,RA-012_wrist_flange.STEP
+RA-013,气动夹爪安装体,1,6061-T6,自制件原生建模,RA-013_gripper_body.SLDPRT,RA-013_gripper_body.STEP
+RA-014,夹爪手指,2,45钢,自制件原生建模,RA-014_gripper_finger.SLDPRT,RA-014_gripper_finger.STEP
+RA-015,夹爪气缸简化件,1,外购件,外购简化,RA-015_pneumatic_actuator.SLDPRT,RA-015_pneumatic_actuator.STEP

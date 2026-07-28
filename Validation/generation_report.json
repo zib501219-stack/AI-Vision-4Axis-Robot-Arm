@@ -1,0 +1,373 @@
+{
+  "project": {
+    "folder": "01_4axis_sorting_robot",
+    "title": "四轴零件分拣机械臂结构设计",
+    "code": "RA",
+    "resume": [
+      "额定负载 2 kg",
+      "工作半径约 500 mm",
+      "底座回转加三段臂结构",
+      "气动夹爪"
+    ]
+  },
+  "parts": [
+    {
+      "number": "RA-001",
+      "name": "底座安装板",
+      "native": "SolidWorks\\parts\\RA-001_base_plate.SLDPRT",
+      "step": "STEP\\parts\\RA-001_base_plate.STEP",
+      "png": "Screenshots\\RA-001_base_plate.png",
+      "native_bytes": 93447,
+      "step_bytes": 46766,
+      "png_bytes": 104631,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-002",
+      "name": "回转立柱",
+      "native": "SolidWorks\\parts\\RA-002_base_column.SLDPRT",
+      "step": "STEP\\parts\\RA-002_base_column.STEP",
+      "png": "Screenshots\\RA-002_base_column.png",
+      "native_bytes": 88927,
+      "step_bytes": 23324,
+      "png_bytes": 98703,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-003",
+      "name": "立柱上法兰",
+      "native": "SolidWorks\\parts\\RA-003_top_flange.SLDPRT",
+      "step": "STEP\\parts\\RA-003_top_flange.STEP",
+      "png": "Screenshots\\RA-003_top_flange.png",
+      "native_bytes": 112835,
+      "step_bytes": 65217,
+      "png_bytes": 112406,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-004",
+      "name": "J1电机减速机简化件",
+      "native": "SolidWorks\\parts\\RA-004_j1_motor_reducer.SLDPRT",
+      "step": "STEP\\parts\\RA-004_j1_motor_reducer.STEP",
+      "png": "Screenshots\\RA-004_j1_motor_reducer.png",
+      "native_bytes": 92253,
+      "step_bytes": 54230,
+      "png_bytes": 95482,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-005",
+      "name": "肩部支撑侧板",
+      "native": "SolidWorks\\parts\\RA-005_shoulder_plate.SLDPRT",
+      "step": "STEP\\parts\\RA-005_shoulder_plate.STEP",
+      "png": "Screenshots\\RA-005_shoulder_plate.png",
+      "native_bytes": 101779,
+      "step_bytes": 52066,
+      "png_bytes": 108154,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-006",
+      "name": "J2阶梯轴",
+      "native": "SolidWorks\\parts\\RA-006_j2_shaft.SLDPRT",
+      "step": "STEP\\parts\\RA-006_j2_shaft.STEP",
+      "png": "Screenshots\\RA-006_j2_shaft.png",
+      "native_bytes": 77364,
+      "step_bytes": 23324,
+      "png_bytes": 89859,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-007",
+      "name": "上臂侧板",
+      "native": "SolidWorks\\parts\\RA-007_upper_arm_link.SLDPRT",
+      "step": "STEP\\parts\\RA-007_upper_arm_link.STEP",
+      "png": "Screenshots\\RA-007_upper_arm_link.png",
+      "native_bytes": 122759,
+      "step_bytes": 73349,
+      "png_bytes": 126196,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-008",
+      "name": "J3阶梯轴",
+      "native": "SolidWorks\\parts\\RA-008_j3_shaft.SLDPRT",
+      "step": "STEP\\parts\\RA-008_j3_shaft.STEP",
+      "png": "Screenshots\\RA-008_j3_shaft.png",
+      "native_bytes": 76654,
+      "step_bytes": 23328,
+      "png_bytes": 88968,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-009",
+      "name": "前臂侧板",
+      "native": "SolidWorks\\parts\\RA-009_forearm_link.SLDPRT",
+      "step": "STEP\\parts\\RA-009_forearm_link.STEP",
+      "png": "Screenshots\\RA-009_forearm_link.png",
+      "native_bytes": 122791,
+      "step_bytes": 73322,
+      "png_bytes": 126865,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-010",
+      "name": "腕部轴",
+      "native": "SolidWorks\\parts\\RA-010_wrist_shaft.SLDPRT",
+      "step": "STEP\\parts\\RA-010_wrist_shaft.STEP",
+      "png": "Screenshots\\RA-010_wrist_shaft.png",
+      "native_bytes": 76185,
+      "step_bytes": 23342,
+      "png_bytes": 89339,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-011",
+      "name": "关节电机减速机简化件",
+      "native": "SolidWorks\\parts\\RA-011_j2_j3_motor.SLDPRT",
+      "step": "STEP\\parts\\RA-011_j2_j3_motor.STEP",
+      "png": "Screenshots\\RA-011_j2_j3_motor.png",
+      "native_bytes": 92293,
+      "step_bytes": 51644,
+      "png_bytes": 94593,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-012",
+      "name": "腕部连接法兰",
+      "native": "SolidWorks\\parts\\RA-012_wrist_flange.SLDPRT",
+      "step": "STEP\\parts\\RA-012_wrist_flange.STEP",
+      "png": "Screenshots\\RA-012_wrist_flange.png",
+      "native_bytes": 109364,
+      "step_bytes": 54630,
+      "png_bytes": 109192,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-013",
+      "name": "气动夹爪安装体",
+      "native": "SolidWorks\\parts\\RA-013_gripper_body.SLDPRT",
+      "step": "STEP\\parts\\RA-013_gripper_body.STEP",
+      "png": "Screenshots\\RA-013_gripper_body.png",
+      "native_bytes": 91727,
+      "step_bytes": 42765,
+      "png_bytes": 97665,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-014",
+      "name": "夹爪手指",
+      "native": "SolidWorks\\parts\\RA-014_gripper_finger.SLDPRT",
+      "step": "STEP\\parts\\RA-014_gripper_finger.STEP",
+      "png": "Screenshots\\RA-014_gripper_finger.png",
+      "native_bytes": 90984,
+      "step_bytes": 44202,
+      "png_bytes": 105782,
+      "features": [
+        "verified in original generation report"
+      ]
+    },
+    {
+      "number": "RA-015",
+      "name": "夹爪气缸简化件",
+      "native": "SolidWorks\\parts\\RA-015_pneumatic_actuator.SLDPRT",
+      "step": "STEP\\parts\\RA-015_pneumatic_actuator.STEP",
+      "png": "Screenshots\\RA-015_pneumatic_actuator.png",
+      "native_bytes": 82227,
+      "step_bytes": 42763,
+      "png_bytes": 95168,
+      "features": [
+        "verified in original generation report"
+      ]
+    }
+  ],
+  "subassemblies": [
+    {
+      "name": "RA-100_base_module",
+      "native": "SolidWorks\\assemblies\\RA-100_base_module.SLDASM",
+      "step": "STEP\\assemblies\\RA-100_base_module.STEP",
+      "png": "Screenshots\\RA-100_base_module.png",
+      "occurrences": [
+        "base_plate",
+        "column",
+        "top_flange",
+        "j1_drive",
+        "shoulder_left",
+        "shoulder_right",
+        "j2_shaft"
+      ],
+      "native_bytes": 136253,
+      "step_bytes": 290305,
+      "png_bytes": 128970
+    },
+    {
+      "name": "RA-200_arm_module",
+      "native": "SolidWorks\\assemblies\\RA-200_arm_module.SLDASM",
+      "step": "STEP\\assemblies\\RA-200_arm_module.STEP",
+      "png": "Screenshots\\RA-200_arm_module.png",
+      "occurrences": [
+        "upper_arm_left",
+        "upper_arm_right",
+        "j3_shaft",
+        "j3_drive",
+        "forearm_left",
+        "forearm_right",
+        "wrist_shaft",
+        "j2_drive"
+      ],
+      "native_bytes": 115387,
+      "step_bytes": 272281,
+      "png_bytes": 108246
+    },
+    {
+      "name": "RA-300_gripper_module",
+      "native": "SolidWorks\\assemblies\\RA-300_gripper_module.SLDASM",
+      "step": "STEP\\assemblies\\RA-300_gripper_module.STEP",
+      "png": "Screenshots\\RA-300_gripper_module.png",
+      "occurrences": [
+        "wrist_flange",
+        "gripper_body",
+        "pneumatic_actuator",
+        "finger_left",
+        "finger_right"
+      ],
+      "native_bytes": 114313,
+      "step_bytes": 203762,
+      "png_bytes": 119943
+    }
+  ],
+  "main_assembly": {
+    "name": "RA-000_main_assembly",
+    "native": "SolidWorks\\assemblies\\RA-000_main_assembly.SLDASM",
+    "step": "STEP\\assemblies\\RA-000_main_assembly.STEP",
+    "png": "Screenshots\\RA-000_main_assembly.png",
+    "subassemblies": [
+      "RA-100_base_module",
+      "RA-200_arm_module",
+      "RA-300_gripper_module"
+    ],
+    "native_bytes": 204070,
+    "step_bytes": 783510,
+    "png_bytes": 121684
+  },
+  "drawings": [
+    {
+      "source": "SolidWorks\\parts\\RA-001_base_plate.SLDPRT",
+      "slddrw": "Drawings\\RA-001_base_plate.SLDDRW",
+      "pdf": "Drawings\\RA-001_base_plate.PDF",
+      "dxf": "Drawings\\RA-001_base_plate.DXF",
+      "slddrw_bytes": 90013,
+      "pdf_bytes": 114515,
+      "dxf_bytes": 59656
+    },
+    {
+      "source": "SolidWorks\\parts\\RA-002_base_column.SLDPRT",
+      "slddrw": "Drawings\\RA-002_base_column.SLDDRW",
+      "pdf": "Drawings\\RA-002_base_column.PDF",
+      "dxf": "Drawings\\RA-002_base_column.DXF",
+      "slddrw_bytes": 96700,
+      "pdf_bytes": 115675,
+      "dxf_bytes": 55018
+    },
+    {
+      "source": "SolidWorks\\parts\\RA-003_top_flange.SLDPRT",
+      "slddrw": "Drawings\\RA-003_top_flange.SLDDRW",
+      "pdf": "Drawings\\RA-003_top_flange.PDF",
+      "dxf": "Drawings\\RA-003_top_flange.DXF",
+      "slddrw_bytes": 111532,
+      "pdf_bytes": 117275,
+      "dxf_bytes": 69413
+    },
+    {
+      "source": "SolidWorks\\parts\\RA-005_shoulder_plate.SLDPRT",
+      "slddrw": "Drawings\\RA-005_shoulder_plate.SLDDRW",
+      "pdf": "Drawings\\RA-005_shoulder_plate.PDF",
+      "dxf": "Drawings\\RA-005_shoulder_plate.DXF",
+      "slddrw_bytes": 94314,
+      "pdf_bytes": 114762,
+      "dxf_bytes": 60548
+    },
+    {
+      "source": "SolidWorks\\parts\\RA-006_j2_shaft.SLDPRT",
+      "slddrw": "Drawings\\RA-006_j2_shaft.SLDDRW",
+      "pdf": "Drawings\\RA-006_j2_shaft.PDF",
+      "dxf": "Drawings\\RA-006_j2_shaft.DXF",
+      "slddrw_bytes": 92126,
+      "pdf_bytes": 115293,
+      "dxf_bytes": 55007
+    },
+    {
+      "source": "SolidWorks\\parts\\RA-007_upper_arm_link.SLDPRT",
+      "slddrw": "Drawings\\RA-007_upper_arm_link.SLDDRW",
+      "pdf": "Drawings\\RA-007_upper_arm_link.PDF",
+      "dxf": "Drawings\\RA-007_upper_arm_link.DXF",
+      "slddrw_bytes": 99926,
+      "pdf_bytes": 115381,
+      "dxf_bytes": 61164
+    },
+    {
+      "source": "SolidWorks\\parts\\RA-009_forearm_link.SLDPRT",
+      "slddrw": "Drawings\\RA-009_forearm_link.SLDDRW",
+      "pdf": "Drawings\\RA-009_forearm_link.PDF",
+      "dxf": "Drawings\\RA-009_forearm_link.DXF",
+      "slddrw_bytes": 98287,
+      "pdf_bytes": 115220,
+      "dxf_bytes": 61111
+    },
+    {
+      "source": "SolidWorks\\parts\\RA-013_gripper_body.SLDPRT",
+      "slddrw": "Drawings\\RA-013_gripper_body.SLDDRW",
+      "pdf": "Drawings\\RA-013_gripper_body.PDF",
+      "dxf": "Drawings\\RA-013_gripper_body.DXF",
+      "slddrw_bytes": 95157,
+      "pdf_bytes": 114825,
+      "dxf_bytes": 60109
+    },
+    {
+      "source": "SolidWorks\\parts\\RA-014_gripper_finger.SLDPRT",
+      "slddrw": "Drawings\\RA-014_gripper_finger.SLDDRW",
+      "pdf": "Drawings\\RA-014_gripper_finger.PDF",
+      "dxf": "Drawings\\RA-014_gripper_finger.DXF",
+      "slddrw_bytes": 88438,
+      "pdf_bytes": 113124,
+      "dxf_bytes": 56724
+    },
+    {
+      "source": "SolidWorks\\assemblies\\RA-000_main_assembly.SLDASM",
+      "slddrw": "Drawings\\RA-000_main_assembly.SLDDRW",
+      "pdf": "Drawings\\RA-000_main_assembly.PDF",
+      "dxf": "Drawings\\RA-000_main_assembly.DXF",
+      "slddrw_bytes": 285626,
+      "pdf_bytes": 123612,
+      "dxf_bytes": 180962
+    }
+  ],
+  "errors": [],
+  "status": "generated"
+}
