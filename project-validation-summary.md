@@ -1,5 +1,16 @@
-# Validation summary
+# 数字工程验收总结
 
-STEP generated successfully. Geometry inspection: bounding box 1156 x 758 x 1448 mm, 1215 faces, 1983 edges. ISO, opposite, front and top images were generated and visually reviewed. URDF generation-time structural validation passed. Calculation chain is internally consistent with 2 kg payload and 490 mm reach. Physical repeatability, ANSYS results, ROS runtime planning and vision accuracy remain explicitly pending.
+项目：AI视觉四轴机器人工作站  
+冻结日期：2026-07-28
 
-2D drawing QA passed: four bilingual DXF sheets, four PDF sheets, four PNG previews and one four-page drawing book. The A2 assembly drawing uses real orthographic hidden-line projections from the validated detailed STEP workcell; annotations use mainland-China simplified Chinese and GB/T terminology.
+## 结论
+
+除实机验证外，可在当前软件环境中真实完成的数字工程资料已经收口。12个受控关键件的STEP、DXF和PDF图纸全部登记；39个P1筛查项已经逐项给出工程分类和关闭依据；运动/节拍、梁单元与三维实体有限元、控制资料和采购技术条件均纳入验收矩阵。
+
+SolidWorks/NX原生装配不是“已完成”项：本机当前无可用SolidWorks自动化接口，NX 12许可证不可用。仓库保留失败证据和恢复步骤，不放置伪造的SLDASM、SLDDRW或NX PRT。现有可编辑参数源、STEP装配和受控零件图是当前真实交付基线。
+
+## 最终边界
+
+- 数字工程资料：完成（详见 `acceptance_matrix.csv`）。
+- 原生商业CAD文件：外部软件/许可阻塞，证据已归档。
+- 实机验证：待样机完成后执行，详见 `physical_validation_plan.md`。
